@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Download, Menu, X } from "lucide-react";
+import { FileText, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { navigation, profile, siteLinks } from "@/constants";
@@ -116,8 +116,8 @@ const Header = () => {
               size="lg"
               className="ml-1 h-10 gap-2 px-4"
             >
-              <a href={profile.resumeUrl} download>
-                <Download className="size-4" />
+              <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
+                <FileText className="size-4" />
                 Resume
               </a>
             </Button>
@@ -178,9 +178,9 @@ const Header = () => {
                 size="sm"
                 className="mt-2 h-9 gap-2"
               >
-                <a href={profile.resumeUrl} download onClick={closeMobileMenu}>
-                  <Download className="size-4" />
-                  Download Resume
+                <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
+                  <FileText className="size-4" />
+                  View Resume
                 </a>
               </Button>
             </nav>

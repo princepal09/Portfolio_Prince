@@ -16,7 +16,7 @@ export const profile = {
   githubUrl: `https://github.com/${githubUsername}`,
   linkedinUrl: "https://linkedin.com/in/princepal09",
   instagramUrl: "https://www.instagram.com/iprince_pal/",
-  resumeUrl: "/PRINCE_RESUME.pdf",
+  resumeUrl: "/Prince_Pal_Resume.pdf",
 };
 
 export const siteLinks = {
