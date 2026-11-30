@@ -26,13 +26,13 @@ const Experience = () => {
               <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-3">
                 <div className="flex items-center gap-4">
                   {exp.logo ? (
-                    <div className="flex size-14 shrink-0 items-center justify-center rounded-lg bg-white">
+                    <div className={`flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-lg${exp.logoFullBleed ? "" : " bg-white"}`}>
                       <Image
                         src={exp.logo}
                         alt=""
-                        width={48}
-                        height={48}
-                        className="size-12 object-contain"
+                        width={exp.logoFullBleed ? 56 : 48}
+                        height={exp.logoFullBleed ? 56 : 48}
+                        className={`${exp.logoFullBleed ? "size-14" : "size-12"} object-contain`}
                       />
                     </div>
                   ) : (

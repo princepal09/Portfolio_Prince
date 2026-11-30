@@ -378,6 +378,7 @@ export const projects: IProject[] = [
 export interface IExperience {
   company: string;
   logo?: string;
+  logoFullBleed?: boolean;
   role: string;
   location?: string;
   duration: string;
@@ -390,15 +391,14 @@ export interface IExperience {
 
 export const experiences: IExperience[] = [
   {
-    company: "Mend Solutions",
-    logo: "/mend-logo.png",
-    role: "Software Engineer Trainee",
-    duration: "Sep 15, 2026 – Present",
-    current: true,
+    company: "Mind Power Solutions LLC",
+    logo: "/mind-power-solutions-logo.png",
+    role: "Full Stack Web Development Intern",
+    duration: "Aug 17, 2026 – Nov 17, 2026",
     contributions: [
-      "Contribute across the frontend and backend of a full-stack application using React, Express.js, Node.js, and PostgreSQL.",
-      "Work with FastAPI alongside the main application stack.",
-      "Assist with deploying applications to a virtual private server (VPS).",
+      "Contributed across the frontend and backend of a full-stack application using React, Express.js, Node.js, and PostgreSQL.",
+      "Worked with FastAPI alongside the main application stack.",
+      "Assisted with deploying applications to a virtual private server (VPS).",
     ],
     technologies: [
       "PostgreSQL",
@@ -410,6 +410,37 @@ export const experiences: IExperience[] = [
       "Docker",
       "VPS",
     ],
+    certificate: "/mind-power-solutions-certificate.png",
+  },
+  {
+    company: "Particle14 Infotech Pvt. Ltd.",
+    logo: "/particle14-logo.svg",
+    logoFullBleed: true,
+    role: "Full Stack Developer Intern",
+    duration: "Apr 10, 2026 – Jul 10, 2026",
+    contributions: [
+      "Developed and maintained responsive, user-friendly web application interfaces using modern frontend technologies.",
+      "Designed and implemented backend services, RESTful APIs, and application logic to support core functionality.",
+      "Connected frontend components to backend services backed by PostgreSQL and MongoDB databases to support application data flow.",
+      "Implemented features, debugged and tested applications, and contributed to deployment and ongoing maintenance.",
+    ],
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "MongoDB",
+      "PostgreSQL",
+      "JWT Authentication",
+      "Git",
+      "GitHub",
+      "Docker",
+    ],
+    certificate: "/particle14-internship-certificate.jpeg",
   },
   {
     company: "3Skills",

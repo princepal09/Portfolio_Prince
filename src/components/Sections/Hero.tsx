@@ -3,13 +3,11 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowDownRight, Mail } from "lucide-react";
-import { experiences, profile, sections, siteAssets } from "@/constants";
+import { profile, sections, siteAssets } from "@/constants";
 import { HeroOrnament } from "../HeroOrnament";
 import { Button } from "../ui/button";
 
 export default function Hero() {
-  const currentRole = experiences.find((experience) => experience.current);
-
   return (
     <section id={sections.about} className="container mx-auto px-5 pb-10 pt-28 sm:px-10 md:pb-14 md:pt-32">
       <div className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
@@ -39,11 +37,6 @@ export default function Hero() {
           <p className="max-w-md text-xl leading-relaxed text-muted-foreground md:text-2xl">
             {profile.tagline}
           </p>
-          {currentRole && (
-            <p className="mt-4 text-sm text-muted-foreground">
-              {currentRole.role} at <span className="font-medium text-foreground">{currentRole.company}</span>
-            </p>
-          )}
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild className="h-11 gap-2 px-4">
               <a href={`#${sections.projects}`}>
