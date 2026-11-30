@@ -410,7 +410,7 @@ export const experiences: IExperience[] = [
       "Docker",
       "VPS",
     ],
-    certificate: "/mind-power-solutions-certificate.png",
+    certificate: "/prince-pal-mind-power-solutions-internship-certificate.pdf",
   },
   {
     company: "Particle14 Infotech Pvt. Ltd.",
@@ -440,7 +440,7 @@ export const experiences: IExperience[] = [
       "GitHub",
       "Docker",
     ],
-    certificate: "/particle14-internship-certificate.jpeg",
+    certificate: "/prince-pal-particle14-internship-certificate.pdf",
   },
   {
     company: "3Skills",
