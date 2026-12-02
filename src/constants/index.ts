@@ -244,6 +244,36 @@ export const projects: IProject[] = [
     ],
   },
   {
+    title: "Shortly — URL Shortener",
+    description:
+      "A full-stack link management app for creating short URLs, managing destinations, and tracking clicks, with a one-time Pro upgrade for unlimited links.",
+    image: "/shortly.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "Node.js",
+      "Prisma",
+      "BullMQ",
+      "JWT",
+      "Razorpay",
+      "Docker",
+    ],
+    liveUrl: "https://shortly-pi-sooty.vercel.app/",
+    githubUrl: "https://github.com/princepal09/URL_SHORTENER--AdvancedBackendLearning",
+    features: [
+      "User registration and login with JWT authentication and bcrypt password hashing",
+      "Link dashboard with short URL creation, destination updates, and cursor pagination",
+      "Click analytics processed in the background with BullMQ and retry handling",
+      "Redis caching with Bloom filter checks and distributed cache-rebuild locks",
+      "Scheduled cache warming for popular links",
+      "Redis-backed rate limits and a per-user token bucket for link creation",
+      "One-time Razorpay Pro upgrade from 5 free URLs to unlimited links",
+    ],
+  },
+  {
     title: "StudyNotion",
     description:
       "A learning platform where instructors publish courses and students purchase lessons and track their progress.",
